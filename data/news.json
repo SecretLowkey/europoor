@@ -1,8 +1,59 @@
 {
- "generated": "2026-12-05T13:37:07Z",
+ "generated": "2026-12-05T15:29:12Z",
  "next_refresh_minutes": 15,
- "sources_count": 2338,
+ "sources_count": 2339,
  "items": [
+  {
+   "id": "c895b0757909",
+   "title": "Kenya, Finland strengthen circular economy partnership through dialogue",
+   "source": "Kenya News Agency",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemNmaVBjMEpmczVNSWZ1dF9GaHRWeWxJNVhBX0w3eVpHWkwteWFhaGh2YzdrQ3VXS0N4eHFwVG5JLTZYNlY0VzdGdHhmN3dHM1JYMmRlVTNESlJnSW5lM1BoSV9mT1dUemdNRmN1ZXc3U0lQSVEzMFd6RXZsZWVGSGJkT0NhYTU0TzJtWW9Dd3pmcVVlY1dpLWZxRHZ0ekJk?oc=5",
+   "published": "2026-12-05T14:44:56Z",
+   "category": "economy",
+   "countries": [
+    "FI"
+   ],
+   "severity": 0,
+   "direction": "flat",
+   "points": 0.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Filed for completeness. Completeness remains elusive."
+  },
+  {
+   "id": "a4470cd97dd8",
+   "title": "Why Swedes Place Lamps on Their Windowsills: How to Create a Cozy Atmosphere at Home Without Breaking the Bank",
+   "source": "www.unian.info",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkpQVGZ1Q2VDU0lDcDRlN2xpaHNBb3pxVmFHcHIzbXZSVlB4U3I5dkplNjgwcW5YQnNhbUNkeTM2X0t1bWV3U2d0b2o2a1p6REtCV05oSXdkQkFHaXZaYl9YRXBGaUl2QmtQVGh2UjdMZUc0OEVweDBubGh2SzZleXUtVTF0MFJZbnp2VXVXVEotNFg3UTRveFdvN28?oc=5",
+   "published": "2026-12-05T13:30:00Z",
+   "category": "housing",
+   "countries": [
+    "SE"
+   ],
+   "severity": 0,
+   "direction": "flat",
+   "points": 0.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Nothing happened, officially. Minutes to follow."
+  },
+  {
+   "id": "0070ff9461ec",
+   "title": "Italy’s budget committee backs €7.28 billion F-35 funding plan",
+   "source": "Envanter Medya",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMFVsTHc3WVc2RDE4Ynh5UVJVRTdYX1BPSVRvSWt3TDdwUXBSek8wbHBFbk05UG1WbmJnNnBVelVxeFB6VG9sMk1WQkZyaXl5b3o5UnNjbkU1WEtNaWNfNEpOcjVvUHd0ZHVuekZB?oc=5",
+   "published": "2026-12-05T13:22:56Z",
+   "category": "government",
+   "countries": [
+    "IT"
+   ],
+   "severity": 0,
+   "direction": "flat",
+   "points": 0.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Statement issued. Statement contained words."
+  },
   {
    "id": "22f0cd37e254",
    "title": "Daresbury housebuilder reports £200m contribution to UK economy",
@@ -16,8 +67,13 @@
    "severity": 0,
    "direction": "flat",
    "points": 0.0,
-   "corroboration": 1,
-   "also": [],
+   "corroboration": 2,
+   "also": [
+    {
+     "source": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUm5qajJoOHoybklMQnZFTko0RXVRN190QjRrQ1gxaWYzV25ia3psOHp4eUJLMDVVb1JWTmdhX0xRUUtCZXdPT2pMLUJvRGRCWDU2LTFvbm0wU1pUdUFsSmpnb25iNnZnWW1zcGdEWnZNaFBrR3dzWTVncVB0X2NvaEh2QV9wODAweWVUUHBfM3NSTDA?oc=5"
+    }
+   ],
    "memo": "Statement issued. Statement contained words."
   },
   {
@@ -104,6 +160,23 @@
    "corroboration": 1,
    "also": [],
    "memo": "Classified as 'regrettable'. Filed alphabetically."
+  },
+  {
+   "id": "0e273cff6fe6",
+   "title": "European Power Prices Spike as Cold Snap Hits",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTBhUnBvUWhZR0JJcV9pTXhVOWJhaVRMREp1a2VrdXhNYU5KT3RodV9TcUdaTEpPd1hWSzR4aHY5V3ZrR3J2NTItSTFiQTU5OW1VVHAzWEowZ2EwTWNtcEZ6LWxPdTZnQUdVQUtFeVo1MVZESXFFM0JlRHdFRmFwMHpR?oc=5",
+   "published": "2026-12-05T11:25:00Z",
+   "category": "energy",
+   "countries": [
+    "EU"
+   ],
+   "severity": 1,
+   "direction": "down",
+   "points": 1.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Ministers are monitoring the situation closely, from a safe distance."
   },
   {
    "id": "0f48cf6a1ff8",
@@ -233,8 +306,13 @@
    "severity": 0,
    "direction": "flat",
    "points": 0.0,
-   "corroboration": 1,
-   "also": [],
+   "corroboration": 2,
+   "also": [
+    {
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXN3SUdWTllHSVVIaFVsV1NldGVfUWdOdS1Id3p4VW4zaXZSTENSZ0V3R3lDWXhOR2dGaVVubE1hLW5aN1JDSGI1ekVhT2s3S0FUT3BIS1hkODJtZng4ZzNpeTM0YVhvMlI1R0VZNEZtSmFwQkV3WHBORFdWYzB0aXJLVTBBeW9CWURRaXFQdWdVVUpySjExZk1SRDM2eGFleDBuYzM2LWFldkJVVVg0TTRYMFNKZEJfeHZJTUJvZldvUQ?oc=5"
+    }
+   ],
    "memo": "Filed for completeness. Completeness remains elusive."
   },
   {
@@ -254,6 +332,23 @@
    "corroboration": 1,
    "also": [],
    "memo": "Filed in triplicate. Two copies lost in a restructuring."
+  },
+  {
+   "id": "18cf4b55a55c",
+   "title": "Germany: Is Saxony-Anhalt's economy really struggling?",
+   "source": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1Bwb1U4SjF3a2ZNclF1cEFIZGtQdC1pakdwOXJVcTJLWVhSaEYyckQtMUxWLU0zZWlNb05FMDA4SWZxNFBjdWM0Sm9TczUwX09sdVpidlc5elh0TUx0VGpMeHFISjFLRUhJNk5YTmtBa21KVE43QlNzZ0pmTnNlRGJGaTRmbFJmY2lfd25TcHh5MUhFdUc2N2h2b3PSAZwBQVVfeXFMTTJMVmpick5ULXFHb0xabVcwMDZtbWxfUEFuN1JLQm1BZllCZ1JUV2pTRDVuUzN2MndmWW8yR2U1bXBXdzJwSlpyUE5qc1FRWVdXdy1lc2JIaWJxU2w0ZEUtdklPbTBSTWRZM3BQeXFGM01RSHFucWswNzhuRWZTMXNjUWx5Nm41eUY2SUM4R0dwVXBJemQ2WE5ucUpE?oc=5",
+   "published": "2026-12-05T09:12:10Z",
+   "category": "economy",
+   "countries": [
+    "DE"
+   ],
+   "severity": 1,
+   "direction": "down",
+   "points": 1.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Classified as 'regrettable'. Filed alphabetically."
   },
   {
    "id": "31b74fc550c6",
@@ -712,6 +807,25 @@
    "memo": "A rare positive filing. Staff have been asked to remain calm."
   },
   {
+   "id": "9e34af4b91c7",
+   "title": "Henny Reistad scores half of Norway's goals in 26-24 Euro win over Romania",
+   "source": "懂球帝",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tX3JhMVFhYjFZeWl4amwzRFNacG9MUWJvcmlVSEVocGNLN2ZTMndsSkN4UlFxN24ySW51V0dZNlIzcEVzTG54Q0ZOZTRlcjg?oc=5",
+   "published": "2026-12-04T21:47:00Z",
+   "category": "economy",
+   "countries": [
+    "NO",
+    "RO",
+    "EU"
+   ],
+   "severity": 0,
+   "direction": "flat",
+   "points": 0.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Filed for completeness. Completeness remains elusive."
+  },
+  {
    "id": "074d83900774",
    "title": "EU steel distributors expect stable activity and rising prices",
    "source": "Металлургпром",
@@ -781,6 +895,23 @@
    "corroboration": 1,
    "also": [],
    "memo": "Forwarded to the relevant committee, which is itself under review."
+  },
+  {
+   "id": "5f8d5e414ff8",
+   "title": "I Paesi Bassi incentivano l’uso di idrogeno green nell’industria con un budget di 300 milioni di euro",
+   "source": "HydroNews",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1Z4WW56bjI5ei1SNi10bEFCY2x3X1BTNHVNTU0yeHlPOXVFU051UkRrVXM4VjkyUlQ1MGFmUkdndHhHVUtWV3JMRm85YUZnOU8wWmJQeEkxSDVSWU5BQkxIMXI2UXU5Q2JENU1nU0h4N2RodGpua1ZlZHR1SFFwTkZveHdDYWtqMFVlbXMxVEx4WndoamFzZDFyejFNWURKb29PVEVCS0NoZnkzUkVHemx4VEhPR1ZFM2FqcHRveW56RnhVaUtUN05B0gHPAUFVX3lxTFA1aEk5Ry1FdU1OcVFsNWZ6ZEZ3VVUyV2VlY0U0N0dzYzh2Y1ROdTliWmZiRllDY2JRNmlacHBWWENGZC1HSnk3bTNjZHN5OXhLQ0RGcWRTOTBnNkhUQ1RTM25EVllRdEFsVVZfbEZ3MFltd29waTEyNjVDWGtMZC1RN2hTN0dqT2R4OE1XcFpvU1d0a0kyaHFaeGVoaGUxTGxBMHAyRU1KY2lqLWRMd1pRRkJzdklBUkNON013OGVIX1FrXzNmbWx3Z05JNGQ0Yw?oc=5",
+   "published": "2026-12-04T20:28:20Z",
+   "category": "government",
+   "countries": [
+    "EU"
+   ],
+   "severity": 0,
+   "direction": "flat",
+   "points": 0.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Situation stable. 'Stable' is used here in its relative sense."
   },
   {
    "id": "9ca2ea9f833b",
@@ -1400,23 +1531,6 @@
    "memo": "Ministers are monitoring the situation closely, from a safe distance."
   },
   {
-   "id": "2fdfc8ef46da",
-   "title": "Food Price Pressures Keep UK Household Inflation in Focus",
-   "source": "kalkine.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUE2VVRHZHBxaTVpTzBaeGIzb01HRC00NTdYYzhYM1BnTkVob2hFS3pkUldWb2lBYkhicTRYNU55dzBDQnd5TjM3enYzREVjQlN1SzRTN1BZVnhBU0wtUUYyN3JObkJyM3ZRYVY5ajNxMWIzSzlDbTV2cG1leVdUWmdDdjBaOVdtUk9sa1pNbzJSYVY3THdxUENEQi1nbG8?oc=5",
-   "published": "2026-12-04T14:53:00Z",
-   "category": "inflation",
-   "countries": [
-    "GB"
-   ],
-   "severity": 1,
-   "direction": "down",
-   "points": 1.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Directorate notes: the trend remains, regrettably, a trend."
-  },
-  {
    "id": "233f45f98120",
    "title": "UK Growth Forecast Faces a Reality Check as 2027 Headwinds Build",
    "source": "kalkine.co.uk",
@@ -1432,6 +1546,23 @@
    "corroboration": 1,
    "also": [],
    "memo": "Officially a 'soft patch'. The patch now covers most of the map."
+  },
+  {
+   "id": "2fdfc8ef46da",
+   "title": "Food Price Pressures Keep UK Household Inflation in Focus",
+   "source": "kalkine.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUE2VVRHZHBxaTVpTzBaeGIzb01HRC00NTdYYzhYM1BnTkVob2hFS3pkUldWb2lBYkhicTRYNU55dzBDQnd5TjM3enYzREVjQlN1SzRTN1BZVnhBU0wtUUYyN3JObkJyM3ZRYVY5ajNxMWIzSzlDbTV2cG1leVdUWmdDdjBaOVdtUk9sa1pNbzJSYVY3THdxUENEQi1nbG8?oc=5",
+   "published": "2026-12-04T14:53:00Z",
+   "category": "inflation",
+   "countries": [
+    "GB"
+   ],
+   "severity": 1,
+   "direction": "down",
+   "points": 1.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Directorate notes: the trend remains, regrettably, a trend."
   },
   {
    "id": "e1bd8394b12b",
@@ -2202,23 +2333,6 @@
    "memo": "Status: noted, minuted, ignored."
   },
   {
-   "id": "ff774b013c50",
-   "title": "French unions call minimum wage rise 'crumbs' on national strike day",
-   "source": "HR Executive",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTdEdzdlYW5MTUNUN193dDYyZzZJRjFXSXpmdnJBSVk1T256Wk44Q2k3M3JSeFM2QU1YMUtQWDQxUU9iamI4V29paWZYNEgwMS1XcFlCZllTc2NtZHM3YXB4dHVuZDVHV2lDbEJKV0xZd2V3ekljREZ2YXJfSm80TEZLT0w0c2lCMEJMNXJ0cmFfTTRPQnc?oc=5",
-   "published": "2026-12-04T12:02:03Z",
-   "category": "living",
-   "countries": [
-    "FR"
-   ],
-   "severity": 0,
-   "direction": "flat",
-   "points": 0.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Nothing happened, officially. Minutes to follow."
-  },
-  {
    "id": "8da2f1d84e1e",
    "title": "Over half of Britons oppose new data centres in their local area amidst fears over energy costs and the environment",
    "source": "Ipsos",
@@ -2253,24 +2367,6 @@
    "memo": "Communique drafted. Adjectives softened."
   },
   {
-   "id": "2c04bec39b2c",
-   "title": "Bulgaria Tied for Fourth Place in EU for Annual Retail Trade Growth in October, Eurostat Reports",
-   "source": "БТА",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYU41YlNoQ3JHaDdUMnJTWi1kYmFObmoyaWVVR3F3TU8tYmJISVNTR1lJOVp1dTVWbXZKR2YwcXIwSU11SnEtZlZPRWdyb3R5VmRZTGFEYjFqUXRtdWJhN2FMTHNRR05XMWJULS10cnlGVTJLWWpXQW9BWnZDcVJJUmVXNW1jWU9GOS12U1dzcFhIVC1qYXpfOWlNUkhhcWZXMXFiVWUtUFItNVZjMXhkSS10d0JlZlV2aUFISEw0MA?oc=5",
-   "published": "2026-12-04T11:55:00Z",
-   "category": "economy",
-   "countries": [
-    "BG",
-    "EU"
-   ],
-   "severity": 0,
-   "direction": "flat",
-   "points": 0.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Filed for completeness. Completeness remains elusive."
-  },
-  {
    "id": "b9787ac43d39",
    "title": "Swiss National Bank preview: Inflation offers no case for a rate hike",
    "source": "ing think",
@@ -2286,23 +2382,6 @@
    "corroboration": 1,
    "also": [],
    "memo": "Assessment: not ideal. Further assessment: also not ideal."
-  },
-  {
-   "id": "056744fdd2bb",
-   "title": "Viral post lays bare ‘bonkers’ nature of UK energy market",
-   "source": "The London Economic",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1dYR3FWNkRtVnlXQzI4Y3d1LWwxLW9Zc0hqWmplSlpGRXQ3WkVRUGNNTzBZNG5VZkRNNjFrWkM5ZXRRMGpmbjg3RXNOd0otdmVBQ0RKbGhrNVY5ME12QnJiMGJoTDdXMW9RWnRyNmx3V0haS0tZZU96ZjctNFhUdHJpbm5wN0tXTTR0cHRRV0hqYzBTWGpHQjM3WHFGWnphU3dJYg?oc=5",
-   "published": "2026-12-04T11:53:27Z",
-   "category": "energy",
-   "countries": [
-    "GB"
-   ],
-   "severity": 0,
-   "direction": "flat",
-   "points": 0.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Energy security strategy updated. Strategy remains: hope for a mild winter."
   },
   {
    "id": "fa80500b3ef8",
@@ -2337,45 +2416,6 @@
    "corroboration": 1,
    "also": [],
    "memo": "Communique drafted. Adjectives softened."
-  },
-  {
-   "id": "b45114ed7041",
-   "title": "Italy growth forecast: 0.6% GDP growth in 2027",
-   "source": "CEO Magazyn",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSG05Z1dRZXBJaEEtYjliaHpSNjJOQTdVM3JEVFlZNWlfMXRvaVFoTVFCc01kcG5GVUptREJQcEpjOFZ4OGNiNXUzZnVUakdRN0N3S3RjWS1kTXJCdEl5RExwYjRueV9YdWRUUmdwM1B3Wnc?oc=5",
-   "published": "2026-12-04T11:49:44Z",
-   "category": "economy",
-   "countries": [
-    "IT"
-   ],
-   "severity": 0,
-   "direction": "flat",
-   "points": 0.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Directorate notes: forecast revised, again."
-  },
-  {
-   "id": "e29f23b42fac",
-   "title": "Ireland’s SME Sector: How Budget 2027 Could Sup",
-   "source": "businessnewsthisweek.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWFJckU3Y0RxTzBJMVh3MFIyMExtOXlqTktacm5NbEpKMmctX3Q0Vm00ZndUb2JSRmxoUlBieXUxR1N6QmpYeEk3aWZVaDg3YlI3U1lWMGJYdzlmQnlaeVZabHN4dExRYkZ0Z0dSSFBJcFBJZ2t4eXU4azhjNkdpcTJCN0NaVFBrTkFTT2c5cjRxNnBvZWZURExtRW1ENWcxVzIyaHZwTTNBZDdJZmlfNjd2Qnc?oc=5",
-   "published": "2026-12-04T11:49:27Z",
-   "category": "government",
-   "countries": [
-    "IE"
-   ],
-   "severity": 0,
-   "direction": "flat",
-   "points": 0.0,
-   "corroboration": 2,
-   "also": [
-    {
-     "source": "Business News This Week",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWFJckU3Y0RxTzBJMVh3MFIyMExtOXlqTktacm5NbEpKMmctX3Q0Vm00ZndUb2JSRmxoUlBieXUxR1N6QmpYeEk3aWZVaDg3YlI3U1lWMGJYdzlmQnlaeVZabHN4dExRYkZ0Z0dSSFBJcFBJZ2t4eXU4azhjNkdpcTJCN0NaVFBrTkFTT2c5cjRxNnBvZWZURExtRW1ENWcxVzIyaHZwTTNBZDdJZmlfNjd2Qnc?oc=5"
-    }
-   ],
-   "memo": "Statement issued. Statement contained words."
   },
   {
    "id": "8800369536e2",
@@ -2807,20 +2847,20 @@
    ],
    "severity": 1,
    "direction": "down",
-   "points": 1.75,
-   "corroboration": 4,
+   "points": 2.0,
+   "corroboration": 5,
    "also": [
     {
      "source": "Radio News Hub",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc0pBSklCYWVEUlNBY3V2VlllTlBEa24yenU2M29nd2txeG9KQmVFQng2Y2hnTHU2RkJjTGo5dHRuRXFyRk9MVEtjVGNNZ2hBeDQ5R0Roejh5V0lBQXh0dGt3SWZqN1hXVFhWR0dENjU5WEx0cXlraWRwZG82X0FPbElGdTRHMW1vbHdIdTlyWWdFV0tqWlFibkpkQVdEOWJrNGtFTHBpM1hBTUFVQVdlSVNjZGpmeEl2ZjVJ?oc=5"
     },
     {
-     "source": "The Independent",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlMwVkpNbnBfTENtaFRMMUF2dnpMMHlOLV9TOXp2TWxoMU9FdVhIaWNKakZTWFhXYjhyZHVLNVd2M2NDMkgwYWZHOENYdE9PZHEtU2ZTX2FNQ2VXc0FLWWp0N3RVY2hseVlUcXFvS3ZwUkNMRi1sTzBqLTJMQURmdlA3RE5HTXV3Qms4TUphVEctSFYyNmg3emN6Z21LRjJpQWlGbmw3cHlnMDJrWXZNdEwweko1RWdHc1RkOTR0VURwS2ZxVkVnb19WODRJTWcwUmxlTlpnZ2VpQ0pqaGlSYndWVWp6UUdPdmxj?oc=5"
+     "source": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3lOc0xlT0tuemFkNmpUU1UwTElCZ2oyLW80VUZWUFJaWnZOSkdraXhnaWVXc09nMjVrbGVaSWNXN2xuejJ3cG5MN09STnF4M1BWSFZxNDBMRl9yWHpzVnVmN0Z2a3ZBMFg0Um9qV1NFWmI1ZXBhc3lKdEctbW96N0FiajYtMEFpWEZmYzIxX1ZFaVVrVUlnVjRjWUV4aktYeVRKRnlRVmRtS19FMHlsbENnNA?oc=5"
     },
     {
-     "source": "London Evening Standard",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUVZbU84cWlBZTVQb0VfRFJ1dkt1V2c4QmI5TFhQTndlRmZsMEgxSkgxWUtfeE9yUHhZQklqWVotTU1aT19UdUJZaTJ0MklubGs1d20zSlBSZmd2bTlGcnhkWW1OeHl4aFdPM3BKNkUxRmhtMmdGQjAxaVNYQ0NCNHlGQTR0NkcwNHExems5aEU0UzRWbGU5RUVmaHNQcGE3a2dOZ2p4eUo1VFJWUXp0Ug?oc=5"
+     "source": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlMwVkpNbnBfTENtaFRMMUF2dnpMMHlOLV9TOXp2TWxoMU9FdVhIaWNKakZTWFhXYjhyZHVLNVd2M2NDMkgwYWZHOENYdE9PZHEtU2ZTX2FNQ2VXc0FLWWp0N3RVY2hseVlUcXFvS3ZwUkNMRi1sTzBqLTJMQURmdlA3RE5HTXV3Qms4TUphVEctSFYyNmg3emN6Z21LRjJpQWlGbmw3cHlnMDJrWXZNdEwweko1RWdHc1RkOTR0VURwS2ZxVkVnb19WODRJTWcwUmxlTlpnZ2VpQ0pqaGlSYndWVWp6UUdPdmxj?oc=5"
     }
    ],
    "memo": "Lessons will be learned at a date to be confirmed."
@@ -3815,9 +3855,14 @@
    ],
    "severity": 1,
    "direction": "down",
-   "points": 1.0,
-   "corroboration": 1,
-   "also": [],
+   "points": 1.25,
+   "corroboration": 2,
+   "also": [
+    {
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzBzUFhobHp4anRyX0JGdURDS0JMR0E4TXFCdDgtQzRUai1sb2RsZDYzdFpGcGZtSmRUOE1zYk5EV2M3a21NYU1WaDNnMDdVNEJaR3BhYU5UTDNNdTg2WHRLQTVzQ1VRb3VrOFczOHZEc2JLbkxzbEVHdGJ1amE1VW42am1sbkpzS05MRlpKR2NnV0FaZ2FpZGZJbVBBWm9rQjRaSzdWNFJQejdab2NuWHpB?oc=5"
+    }
+   ],
    "memo": "Lessons will be learned at a date to be confirmed."
   },
   {
@@ -5418,6 +5463,23 @@
    "memo": "Stamped, scanned and placed in the tray marked 'eventually'."
   },
   {
+   "id": "0fd0ff23f47d",
+   "title": "How wind energy led to the highest electricity prices in Europe in the last four years",
+   "source": "Spotmedia.ro",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTlZWExLQXJERHFtQUlmbGlla3czMGMzN0NYUE12RnQyc3pacUpmZmZkRnNKa1ZqUk1HTVRXa3NZTDMzRkFoN2loNm9CRDZPcFZtbXBXTHdKMHk3NnFzeWgyNzZyT2Rybkczc2paRnNzTWlRWXhmbk50Nm1DaXg4WHB6Mk5UaThQa2JfTHFKczU5ZnBrUnVtdFl1QWVGb1ZtZDYwRHlRYTlva0pxY1BjVVRGZkV1eHg1TjVIdFBXbDNQQQ?oc=5",
+   "published": "2026-12-02T22:22:06Z",
+   "category": "energy",
+   "countries": [
+    "EU"
+   ],
+   "severity": 2,
+   "direction": "down",
+   "points": 2.0,
+   "corroboration": 1,
+   "also": [],
+   "memo": "Forwarded to the relevant committee, which is itself under review."
+  },
+  {
    "id": "af3a61c9207b",
    "title": "Inflation nears peak as ECB’s Lane supports another rate hike",
    "source": "www.tmgm.com",
@@ -6373,8 +6435,8 @@
    "memo": "Filed in triplicate. Two copies lost in a restructuring."
   },
   {
-   "id": "1e351c2544ee",
-   "title": "Italy youth employment falls 5% in October 2026",
+   "id": "241f39eaff4e",
+   "title": "Italy youth employment falls 5% in October 2026 | CEO Magazine Poland",
    "source": "CEO Magazyn",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02cWNyanUtSE9uYW5QMXZiMGdEcDAyVGRTUGpDWXR6b2FCRWdFNklHSmpoUXRmcDhDTnpOY25TaTBpeWVtOGFrSlJaNGM2dG11eU00bkhpT04wenI0UXl6c0hCSXB3LU1nMVhmdnFoaklZRl9SU085VVl2QQ?oc=5",
    "published": "2026-12-02T13:49:43Z",
@@ -6388,7 +6450,7 @@
    "points": 1.0,
    "corroboration": 1,
    "also": [],
-   "memo": "Communique drafted. Adjectives softened."
+   "memo": "Action: a working group will be convened to consider convening a working group."
   },
   {
    "id": "8ffaf342b680",
@@ -7047,62 +7109,11 @@
    "corroboration": 1,
    "also": [],
    "memo": "Ministers are monitoring the situation closely, from a safe distance."
-  },
-  {
-   "id": "27e16a20ff3d",
-   "title": "Tesla registrations surge across most of Europe, as U.S. sales slide",
-   "source": "CBT News",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1URnprS0FsdWRTSmpIOTlBUmxGZ1E0N2dhaHNDT3BMQzVtUTkxN3JLSnZkQ2xQUktaZmQ2dTIyV3ZlTkVCMEk2aEI3VmRtdGQ1dGk1ckJYYkZJTzh0VWZ2TVJYSEJmaExn?oc=5",
-   "published": "2026-12-02T10:55:22Z",
-   "category": "economy",
-   "countries": [
-    "EU"
-   ],
-   "severity": 1,
-   "direction": "down",
-   "points": 1.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Lessons will be learned at a date to be confirmed."
-  },
-  {
-   "id": "488a021cff2b",
-   "title": "More Than One in Ten Cypriot Households Struggled to Heat Their Homes in 2025",
-   "source": "POLITIS - To the point",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaVdVcGZsUGx5X2YzSW53akdNMzB4VzlKYk4weWxqamo3Y0Vxc2VuWFE4a1U3aVpPeTI4ZmUxdGQwNC1hbG1kVGY5TF9yd0M4Q2N6d0FyVU9rNlpubllQbUNOc3FNdHd2UVNSNmltS0lRQjRQUlNmSUtfcXRxeGhJbm1CajVXMmhjOWJjZjRRcHY4TW1VN0NrTl92LUFldFFLVE9rLUVIWTlqOHRjOWhtcHAtcWlHVFA3ZFVyV1BucmtJZw?oc=5",
-   "published": "2026-12-02T10:54:56Z",
-   "category": "living",
-   "countries": [
-    "CY"
-   ],
-   "severity": 1,
-   "direction": "down",
-   "points": 1.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "The squeeze continues. The Directorate regrets the word 'continues'."
-  },
-  {
-   "id": "698ce2a81623",
-   "title": "Europe’s youth job crisis risks creating a talent-pipeline problem for the continent’s biggest companies",
-   "source": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUhWQjVBN0J2X0tBZVJWaF9wbmF6VEZTOWVZQ0tLOTBiNEtBaFVnMVZpcDQ2VXdZLWhxNGx4OFhCQ01PNE5BMGZlU2lvRTVYWWlUcXFIei1kaE9HaUplVGhKM3JVcEItajhNUF85aHdkeGpCTktqdTFMLUprbktCUUlPRjdUOV9nVTFmRE41MUVMSGRaNUFUeE5paWpsOG1uX1NDQzM5cFBNSFJDMmp6ZTdyclFWRVMwYmxyRzA3bw?oc=5",
-   "published": "2026-12-02T10:52:00Z",
-   "category": "jobs",
-   "countries": [
-    "EU"
-   ],
-   "severity": 2,
-   "direction": "down",
-   "points": 2.0,
-   "corroboration": 1,
-   "also": [],
-   "memo": "Action: a working group will be convened to consider convening a working group."
   }
  ],
  "league": {
   "window": "7d",
-  "updated": "2026-12-05T13:37:07Z",
+  "updated": "2026-12-05T15:29:12Z",
   "table": [
    {
     "pos": 1,
@@ -7110,10 +7121,10 @@
     "slug": "france",
     "name": "France",
     "flag": "🇫🇷",
-    "score": 114.5,
-    "filings": 72,
-    "points": 145.5,
-    "coverage": 161.6,
+    "score": 111.6,
+    "filings": 70,
+    "points": 141.5,
+    "coverage": 160.8,
     "form": [
      "L",
      "W",
@@ -7122,17 +7133,17 @@
      "D"
     ],
     "movement": 0,
-    "score_28d": 443.7,
-    "filings_28d": 298,
-    "score_season": 604.1,
-    "filings_season": 440,
+    "score_28d": 443.2,
+    "filings_28d": 297,
+    "score_season": 601.7,
+    "filings_season": 437,
     "zone": "crisis",
     "weekly": [
-     160.5,
-     62.4,
-     70.1,
-     171.2,
-     126.1
+     159.4,
+     60.7,
+     69.8,
+     174.0,
+     123.4
     ]
    },
    {
@@ -7141,10 +7152,10 @@
     "slug": "united-kingdom",
     "name": "United Kingdom",
     "flag": "🇬🇧",
-    "score": 96.2,
+    "score": 96.5,
     "filings": 131,
-    "points": 191.25,
-    "coverage": 395.0,
+    "points": 191.75,
+    "coverage": 394.8,
     "form": [
      "D",
      "D",
@@ -7153,17 +7164,17 @@
      "L"
     ],
     "movement": 1,
-    "score_28d": 458.5,
-    "filings_28d": 614,
-    "score_season": 556.4,
+    "score_28d": 459.4,
+    "filings_28d": 615,
+    "score_season": 556.3,
     "filings_season": 751,
     "zone": "crisis",
     "weekly": [
-     97.9,
-     82.1,
-     181.3,
-     89.7,
-     106.0
+     97.4,
+     82.6,
+     181.7,
+     88.3,
+     106.7
     ]
    },
    {
@@ -7172,9 +7183,9 @@
     "slug": "germany",
     "name": "Germany",
     "flag": "🇩🇪",
-    "score": 69.9,
-    "filings": 57,
-    "points": 96.25,
+    "score": 70.6,
+    "filings": 58,
+    "points": 97.25,
     "coverage": 189.8,
     "form": [
      "L",
@@ -7184,17 +7195,17 @@
      "D"
     ],
     "movement": -1,
-    "score_28d": 322.6,
-    "filings_28d": 282,
+    "score_28d": 323.4,
+    "filings_28d": 283,
     "score_season": 452.9,
     "filings_season": 380,
     "zone": "crisis",
     "weekly": [
      130.3,
-     88.7,
-     63.6,
-     91.8,
-     77.0
+     88.6,
+     63.2,
+     91.7,
+     78.1
     ]
    },
    {
@@ -7215,17 +7226,17 @@
      "L"
     ],
     "movement": 5,
-    "score_28d": 195.7,
-    "filings_28d": 130,
+    "score_28d": 192.4,
+    "filings_28d": 129,
     "score_season": 237.8,
     "filings_season": 156,
     "zone": "crisis",
     "weekly": [
-     42.1,
-     44.9,
-     35.6,
-     47.3,
-     69.9
+     45.6,
+     41.3,
+     35.3,
+     47.2,
+     70.1
     ]
    },
    {
@@ -7234,10 +7245,10 @@
     "slug": "spain",
     "name": "Spain",
     "flag": "🇪🇸",
-    "score": 59.8,
+    "score": 60.6,
     "filings": 52,
-    "points": 69.25,
-    "coverage": 134.0,
+    "points": 70.25,
+    "coverage": 134.2,
     "form": [
      "D",
      "L",
@@ -7246,17 +7257,17 @@
      "L"
     ],
     "movement": 0,
-    "score_28d": 343.2,
-    "filings_28d": 271,
-    "score_season": 390.5,
-    "filings_season": 311,
+    "score_28d": 345.5,
+    "filings_28d": 273,
+    "score_season": 391.5,
+    "filings_season": 312,
     "zone": "mid",
     "weekly": [
-     47.3,
-     188.6,
-     38.4,
-     62.3,
-     65.9
+     46.2,
+     188.2,
+     41.5,
+     60.7,
+     67.1
     ]
    },
    {
@@ -7265,10 +7276,10 @@
     "slug": "italy",
     "name": "Italy",
     "flag": "🇮🇹",
-    "score": 57.6,
+    "score": 57.8,
     "filings": 33,
     "points": 53.5,
-    "coverage": 86.4,
+    "coverage": 85.8,
     "form": [
      "L",
      "D",
@@ -7277,17 +7288,17 @@
      "D"
     ],
     "movement": 4,
-    "score_28d": 221.4,
+    "score_28d": 222.1,
     "filings_28d": 145,
-    "score_season": 288.9,
-    "filings_season": 189,
+    "score_season": 287.7,
+    "filings_season": 187,
     "zone": "mid",
     "weekly": [
-     67.5,
-     48.9,
-     78.6,
-     34.3,
-     63.4
+     65.9,
+     49.0,
+     79.5,
+     33.5,
+     63.9
     ]
    },
    {
@@ -7296,10 +7307,10 @@
     "slug": "bulgaria",
     "name": "Bulgaria",
     "flag": "🇧🇬",
-    "score": 36.6,
+    "score": 36.5,
     "filings": 23,
     "points": 29.0,
-    "coverage": 62.8,
+    "coverage": 63.0,
     "form": [
      "L",
      "W",
@@ -7308,17 +7319,17 @@
      "D"
     ],
     "movement": -1,
-    "score_28d": 158.4,
+    "score_28d": 158.1,
     "filings_28d": 103,
-    "score_season": 231.9,
+    "score_season": 231.5,
     "filings_season": 144,
     "zone": "mid",
     "weekly": [
-     73.5,
-     16.3,
-     42.2,
-     54.7,
-     40.3
+     73.8,
+     18.0,
+     40.3,
+     54.5,
+     40.4
     ]
    },
    {
@@ -7345,11 +7356,11 @@
     "filings_season": 89,
     "zone": "mid",
     "weekly": [
-     18.0,
+     18.1,
      28.2,
-     31.0,
+     30.9,
      49.6,
-     36.7
+     36.9
     ]
    },
    {
@@ -7358,29 +7369,29 @@
     "slug": "switzerland",
     "name": "Switzerland",
     "flag": "🇨🇭",
-    "score": 32.3,
+    "score": 32.2,
     "filings": 14,
     "points": 21.25,
-    "coverage": 43.4,
+    "coverage": 43.6,
     "form": [
      "L",
      "D",
-     "W",
+     "D",
      "D",
      "L"
     ],
     "movement": 4,
-    "score_28d": 106.3,
+    "score_28d": 106.0,
     "filings_28d": 51,
-    "score_season": 159.0,
+    "score_season": 158.6,
     "filings_season": 74,
     "zone": "mid",
     "weekly": [
-     52.8,
-     28.0,
-     14.0,
-     29.2,
-     35.5
+     52.9,
+     27.9,
+     16.9,
+     26.5,
+     35.6
     ]
    },
    {
@@ -7389,10 +7400,10 @@
     "slug": "latvia",
     "name": "Latvia",
     "flag": "🇱🇻",
-    "score": 30.9,
+    "score": 30.8,
     "filings": 12,
     "points": 16.25,
-    "coverage": 27.6,
+    "coverage": 27.8,
     "form": [
      "D",
      "D",
@@ -7401,16 +7412,16 @@
      "L"
     ],
     "movement": 9,
-    "score_28d": 73.8,
+    "score_28d": 73.5,
     "filings_28d": 30,
-    "score_season": 82.3,
+    "score_season": 82.0,
     "filings_season": 34,
     "zone": "mid",
     "weekly": [
      8.6,
-     10.5,
-     11.9,
-     18.1,
+     10.4,
+     11.8,
+     18.0,
      34.1
     ]
    },
@@ -7438,11 +7449,11 @@
     "filings_season": 90,
     "zone": "mid",
     "weekly": [
-     42.4,
-     59.6,
-     34.6,
-     10.8,
-     30.4
+     42.7,
+     59.5,
+     34.4,
+     10.7,
+     30.5
     ]
    },
    {
@@ -7469,11 +7480,11 @@
     "filings_season": 66,
     "zone": "mid",
     "weekly": [
-     32.4,
+     32.5,
      22.6,
-     17.5,
+     17.4,
      17.7,
-     26.7
+     26.8
     ]
    },
    {
@@ -7485,7 +7496,7 @@
     "score": 23.2,
     "filings": 16,
     "points": 19.25,
-    "coverage": 68.8,
+    "coverage": 69.0,
     "form": [
      "D",
      "L",
@@ -7494,16 +7505,16 @@
      "D"
     ],
     "movement": -1,
-    "score_28d": 173.3,
+    "score_28d": 173.1,
     "filings_28d": 96,
-    "score_season": 222.1,
+    "score_season": 221.8,
     "filings_season": 122,
     "zone": "mid",
     "weekly": [
-     48.8,
-     68.7,
-     52.9,
-     29.3,
+     49.0,
+     68.5,
+     52.5,
+     29.2,
      25.6
     ]
    },
@@ -7513,10 +7524,10 @@
     "slug": "sweden",
     "name": "Sweden",
     "flag": "🇸🇪",
-    "score": 22.8,
+    "score": 22.7,
     "filings": 7,
     "points": 10.0,
-    "coverage": 19.2,
+    "coverage": 19.4,
     "form": [
      "D",
      "W",
@@ -7525,16 +7536,16 @@
      "L"
     ],
     "movement": 2,
-    "score_28d": 69.0,
+    "score_28d": 68.7,
     "filings_28d": 23,
-    "score_season": 100.4,
+    "score_season": 99.9,
     "filings_season": 36,
     "zone": "mid",
     "weekly": [
      31.4,
-     10.1,
-     11.4,
-     21.7,
+     10.0,
+     11.3,
+     21.6,
      25.1
     ]
    },
@@ -7544,28 +7555,28 @@
     "slug": "czechia",
     "name": "Czechia",
     "flag": "🇨🇿",
-    "score": 21.1,
+    "score": 21.0,
     "filings": 11,
     "points": 14.0,
-    "coverage": 44.2,
+    "coverage": 44.4,
     "form": [
      "L",
      "D",
      "D",
      "D",
-     "D"
+     "L"
     ],
     "movement": 2,
-    "score_28d": 83.9,
+    "score_28d": 83.7,
     "filings_28d": 47,
-    "score_season": 126.3,
+    "score_season": 126.1,
     "filings_season": 68,
     "zone": "mid",
     "weekly": [
-     42.5,
-     23.2,
-     16.5,
-     21.3,
+     42.6,
+     23.1,
+     16.4,
+     21.2,
      23.2
     ]
    },
@@ -7575,10 +7586,10 @@
     "slug": "norway",
     "name": "Norway",
     "flag": "🇳🇴",
-    "score": 19.9,
+    "score": 20.3,
     "filings": 8,
-    "points": 10.0,
-    "coverage": 25.2,
+    "points": 10.25,
+    "coverage": 25.6,
     "form": [
      "D",
      "D",
@@ -7587,17 +7598,17 @@
      "L"
     ],
     "movement": -9,
-    "score_28d": 108.6,
+    "score_28d": 108.2,
     "filings_28d": 33,
-    "score_season": 121.5,
+    "score_season": 121.1,
     "filings_season": 38,
     "zone": "mid",
     "weekly": [
-     13.0,
-     21.4,
-     6.0,
-     53.5,
-     21.9
+     12.9,
+     21.2,
+     5.9,
+     53.0,
+     22.4
     ]
    },
    {
@@ -7606,10 +7617,10 @@
     "slug": "denmark",
     "name": "Denmark",
     "flag": "🇩🇰",
-    "score": 17.8,
+    "score": 17.7,
     "filings": 5,
     "points": 8.5,
-    "coverage": 22.8,
+    "coverage": 23.0,
     "form": [
      "L",
      "W",
@@ -7618,15 +7629,15 @@
      "D"
     ],
     "movement": 13,
-    "score_28d": 55.5,
+    "score_28d": 55.3,
     "filings_28d": 16,
-    "score_season": 93.2,
+    "score_season": 92.8,
     "filings_season": 24,
     "zone": "mid",
     "weekly": [
      37.7,
      6.9,
-     31.3,
+     31.0,
      0.0,
      19.6
     ]
@@ -7655,9 +7666,9 @@
     "filings_season": 38,
     "zone": "mid",
     "weekly": [
-     13.5,
-     36.2,
-     14.5,
+     13.6,
+     36.1,
+     14.4,
      15.5,
      19.2
     ]
@@ -7668,10 +7679,10 @@
     "slug": "finland",
     "name": "Finland",
     "flag": "🇫🇮",
-    "score": 16.7,
+    "score": 16.5,
     "filings": 5,
     "points": 7.25,
-    "coverage": 18.8,
+    "coverage": 19.2,
     "form": [
      "L",
      "L",
@@ -7680,17 +7691,17 @@
      "D"
     ],
     "movement": 8,
-    "score_28d": 82.5,
+    "score_28d": 82.2,
     "filings_28d": 24,
-    "score_season": 107.8,
+    "score_season": 107.3,
     "filings_season": 32,
     "zone": "mid",
     "weekly": [
-     25.4,
-     41.9,
-     20.7,
-     5.9,
-     18.4
+     25.2,
+     42.0,
+     20.4,
+     5.8,
+     18.3
     ]
    },
    {
@@ -7717,11 +7728,11 @@
     "filings_season": 29,
     "zone": "mid",
     "weekly": [
-     15.4,
-     24.5,
-     35.1,
+     15.5,
+     24.4,
+     34.9,
      6.3,
-     17.0
+     17.1
     ]
    },
    {
@@ -7748,11 +7759,11 @@
     "filings_season": 59,
     "zone": "mid",
     "weekly": [
-     31.4,
-     69.1,
-     29.6,
+     31.6,
+     69.0,
+     29.4,
      18.9,
-     15.6
+     15.7
     ]
    },
    {
@@ -7779,9 +7790,9 @@
     "filings_season": 35,
     "zone": "mid",
     "weekly": [
-     37.3,
-     47.2,
-     10.7,
+     37.5,
+     47.1,
+     10.6,
      5.2,
      13.5
     ]
@@ -7810,11 +7821,11 @@
     "filings_season": 15,
     "zone": "mid",
     "weekly": [
-     18.3,
+     18.4,
      6.7,
      3.0,
      10.9,
-     13.4
+     13.5
     ]
    },
    {
@@ -7828,8 +7839,8 @@
     "points": 7.5,
     "coverage": 38.6,
     "form": [
-     "D",
      "L",
+     "D",
      "L",
      "D",
      "W"
@@ -7841,11 +7852,11 @@
     "filings_season": 67,
     "zone": "mid",
     "weekly": [
-     32.6,
      32.8,
-     62.2,
+     32.7,
+     61.9,
      29.9,
-     13.3
+     13.4
     ]
    },
    {
@@ -7872,10 +7883,10 @@
     "filings_season": 21,
     "zone": "mid",
     "weekly": [
-     12.1,
+     12.2,
      2.7,
-     15.1,
-     22.6,
+     15.0,
+     22.5,
      13.4
     ]
    },
@@ -7903,7 +7914,7 @@
     "filings_season": 10,
     "zone": "mid",
     "weekly": [
-     18.6,
+     18.7,
      5.1,
      0.0,
      2.0,
@@ -7919,7 +7930,7 @@
     "score": 10.9,
     "filings": 6,
     "points": 7.0,
-    "coverage": 41.4,
+    "coverage": 41.2,
     "form": [
      "D",
      "L",
@@ -7928,17 +7939,17 @@
      "D"
     ],
     "movement": -13,
-    "score_28d": 87.0,
+    "score_28d": 87.2,
     "filings_28d": 41,
-    "score_season": 110.3,
+    "score_season": 110.6,
     "filings_season": 54,
     "zone": "mid",
     "weekly": [
-     23.3,
+     23.5,
      27.4,
-     21.7,
+     21.6,
      25.0,
-     12.0
+     12.1
     ]
    },
    {
@@ -7965,9 +7976,9 @@
     "filings_season": 16,
     "zone": "fine",
     "weekly": [
-     14.0,
+     14.1,
      4.9,
-     4.5,
+     4.4,
      15.1,
      7.4
     ]
@@ -8027,10 +8038,10 @@
     "filings_season": 130,
     "zone": "fine",
     "weekly": [
-     197.1,
+     198.1,
      21.6,
-     21.2,
-     85.1,
+     21.1,
+     84.9,
      5.4
     ]
    },
@@ -8058,9 +8069,9 @@
     "filings_season": 16,
     "zone": "fine",
     "weekly": [
-     19.3,
+     19.4,
      26.1,
-     17.7,
+     17.6,
      0.0,
      0.0
     ]
@@ -8068,18 +8079,18 @@
   ]
  },
  "stats": {
-  "items_24h": 102,
-  "items_7d": 1949,
-  "severe_7d": 58,
+  "items_24h": 78,
+  "items_7d": 1942,
+  "severe_7d": 57,
   "by_category": {
-   "inflation": 251,
+   "inflation": 250,
    "debt": 60,
    "jobs": 158,
-   "energy": 168,
+   "energy": 171,
    "housing": 88,
-   "living": 94,
-   "government": 404,
-   "economy": 726
+   "living": 93,
+   "government": 399,
+   "economy": 723
   },
   "most_filed_country": "GB"
  }
